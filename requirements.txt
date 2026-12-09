@@ -1,0 +1,16 @@
+# Current guarded-attention runtime. Install torch first from the CUDA wheel index.
+transformers==4.57.1
+qwen-vl-utils==0.0.14
+ms-swift==3.12.6
+accelerate==1.11.0
+peft==0.18.1
+datasets==3.6.0
+pyarrow==20.0.0
+pandas<3
+scikit-learn==1.5.1
+numpy==1.26.4
+pillow>=10,<14
+tqdm>=4.66,<5
+sentencepiece==0.1.99
+timm>=0.9.12,<2
+huggingface_hub>=0.34,<1
