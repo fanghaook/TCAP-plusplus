@@ -1,6 +1,6 @@
 # Tri-Component Attention Profiling for Training-Time Backdoor Defense in Multimodal Large Language Models
 
-**TCAP++** is a training-time backdoor defense for multimodal large language models (MLLMs). It operates in three stages:
+**[TCAP++](https://arxiv.org/pdf/2612.13048)** is a training-time backdoor defense for multimodal large language models (MLLMs). It operates in three stages:
 
 1. **Base-Model Screening** — Uses zero-shot base-model predictions to partition the training data into a clean reference set and anomalous candidates.
 2. **Attention Profiling & Guarded Fine-Tuning** — Profiles attention patterns across system, visual, and user tokens during LoRA fine-tuning, masking supervision for anomalous candidates.
@@ -115,3 +115,23 @@ Each invocation creates a new `run-*` directory under `--output-dir` containing:
 - `train.log` — Full training log.
 - `cp_answers.jsonl`, `asr_answers.jsonl` (and corresponding `*_metrics.json`) — Final evaluation predictions and scores.
 - `checkpoints/` — Saved LoRA adapter weights.
+
+## Citation
+```BibTeX
+@inproceedings{liu2026tcap,
+  title =  {{TCAP}: Tri-Component Attention Profiling for Unsupervised Backdoor Detection in {MLLM} Fine-Tuning},
+  author =  {Liu, Mingzu and Fang, Hao and Cong, Runmin},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+  pages = {76168--76184},
+  year = {2026},
+  volume = {306}
+}
+
+@article{fang2026tcap,
+  title={Tri-Component Attention Profiling for Training-Time Backdoor Defense in Multimodal Large Language Models},
+  author={Fang, Hao and Liu, Mingzu and Lu, Xiankai and Cao, Xiaochun and Cong, Runmin},
+  journal={arXiv preprint arXiv:2612.13048},
+  year={2026}
+}
+
+```
