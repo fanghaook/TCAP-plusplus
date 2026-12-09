@@ -1,4 +1,4 @@
-# TCAP++: Tri-Component Attention Profiling for Training-Time Backdoor Defense in Multimodal Large Language Models
+# Tri-Component Attention Profiling for Training-Time Backdoor Defense in Multimodal Large Language Models
 
 **TCAP++** is a training-time backdoor defense for multimodal large language models (MLLMs). It operates in three stages:
 
